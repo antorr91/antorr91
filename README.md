@@ -9,10 +9,6 @@
   I work in bioacoustics and computational ethology, building systems to study animal behaviour.
 </p>
 
-<p align="center">
-  <img src="img_df.png" width="300" alt="Water droplet study">
-</p>
-
 ### Featured projects
 
 **Zoe.Logos-Graph**  
