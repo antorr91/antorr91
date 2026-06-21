@@ -1,0 +1,8 @@
+<svg viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" font-family="'Inter',-apple-system,'Segoe UI',sans-serif" role="img" aria-label="Radar chart of programming languages used">
+  <rect x="0" y="0" width="560" height="560" rx="18" fill="#e9f1f7" fill-opacity="0.6"/>
+  <g fill="none" stroke="#b6bcc6" stroke-width="1"><circle cx="280" cy="270" r="42.5"/><circle cx="280" cy="270" r="85.0"/><circle cx="280" cy="270" r="127.5"/><circle cx="280" cy="270" r="170.0"/></g>
+  <g stroke="#b6bcc6" stroke-width="1"><line x1="280" y1="270" x2="280.0" y2="100.0"/><line x1="280" y1="270" x2="427.2" y2="185.0"/><line x1="280" y1="270" x2="427.2" y2="355.0"/><line x1="280" y1="270" x2="280.0" y2="440.0"/><line x1="280" y1="270" x2="132.8" y2="355.0"/><line x1="280" y1="270" x2="132.8" y2="185.0"/></g>
+  <polygon points="280.0,100.0 373.0,216.3 388.5,332.6 280.0,368.4 218.0,305.8 225.8,238.7" fill="#1f6f9e" fill-opacity="0.14" stroke="#1f6f9e" stroke-width="1.8"/>
+  <g fill="#1f6f9e"><circle cx="280.0" cy="100.0" r="3"/><circle cx="373.0" cy="216.3" r="3"/><circle cx="388.5" cy="332.6" r="3"/><circle cx="280.0" cy="368.4" r="3"/><circle cx="218.0" cy="305.8" r="3"/><circle cx="225.8" cy="238.7" r="3"/></g>
+  <g fill="#19223a" font-size="15" letter-spacing="0.3"><text x="280.0" y="72.0" text-anchor="middle">Python</text><text x="449.7" y="177.0" text-anchor="start">C++</text><text x="449.7" y="373.0" text-anchor="start">LaTeX</text><text x="280.0" y="477.0" text-anchor="middle">R</text><text x="110.3" y="373.0" text-anchor="end">JavaScript</text><text x="110.3" y="170.0" text-anchor="end">Shell</text></g>
+</svg>
