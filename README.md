@@ -12,7 +12,7 @@
 ### Featured projects
 
 **Zoe.Logos-Graph**  
-A comparative atlas of animal communication, an interactive knowledge graph linking species to the vocalisations they produce, the contexts these occur in, the functions they serve, and the peer reviewed studies that document them.  
+It's a comparative atlas of animal communication, where peer-reviewed papers on animal communication are organised in an interactive knowledge graph linking species to the vocalisations they produce, the contexts in which these occur and the functions they serve.  
 [Open the atlas](https://antorr91.github.io/Zoe.Logos-Graph/outputs/index.html) &nbsp;&middot;&nbsp; [Code](https://github.com/antorr91/Zoe.Logos-Graph)
 
 **LIO**  
@@ -20,7 +20,7 @@ A desktop app for behavioural video annotation, syncing audio and behaviour with
 [Code](https://github.com/antorr91/LIO)
 
 **Vocal Echo**  
-A real time closed-loop auditory feedback system in C++ and JUCE for chick vocalisation experiments.  
+A real-time closed-loop auditory feedback system in C++ and JUCE for chick vocalisation experiments.  
 *Code available upon paper acceptance*
 
 ### Languages I use most
